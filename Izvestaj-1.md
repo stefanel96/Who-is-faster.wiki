@@ -1,4 +1,5 @@
 **Ideja i specifikacija:**
+
 Dogovorili smo se oko tehnologija koje cemo koristiti i izvrsili raspodelu poslova za svaki korak. Planiramo da se vodimo Domain Driven Design-om.
 
 Odlucili smo se za Blazor Server-side framework zato sto je nova i zanimljiva tehnologija a savrseno se uklapa u nas projekat za koji je bitna real-time komunikacija izmedju klijenta i server (posto se blazor zasniva na SignalR komunikaciji).
