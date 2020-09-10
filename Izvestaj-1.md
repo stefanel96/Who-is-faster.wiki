@@ -12,4 +12,5 @@ Glavni deo aplikacije je game-loop koji se izvrsava na zasebnom niti na serveru 
 U prvoj iteraciji smo implementirali domenske entitete RegularUser, Text i RoomAggregate (Room, RoomType i RoomPlayer) i interfejse ka repozitorijumima za odgovarajuce entitete.
 
 **Planovi:**
+
 Sledeca korak je implementiranje metoda tj. ponasanja entiteta, interfejsa za aplikativne servise, aplikativne servise i repozitorijume za entitete.
